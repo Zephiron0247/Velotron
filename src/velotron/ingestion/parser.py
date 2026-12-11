@@ -8,7 +8,9 @@ from docx.table import Table
 from docx.text.paragraph import Paragraph
 
 STYLE_RE = re.compile(r"Heading (\d+)")
-NUMBER_RE = re.compile(r"^(\d+(?:\.\d+)*|[A-Z](?:\.\d+)+)\s+(.+)$")
+PIECE = r"\d+(?:[A-Za-z]\d*)?"
+CLAUSE_NUM = rf"(?:{PIECE}(?:\.{PIECE})*|[A-Z](?:\.{PIECE})+)"
+NUMBER_RE = re.compile(rf"^({CLAUSE_NUM})\s+(.+)$")
 
 @dataclass
 class Block:

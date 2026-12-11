@@ -4,4 +4,4 @@ __pycache__/
 .env
 data/
 *.log
-.ipynb_checkpoints/
+.ipynb_checkpoints/*.egg-info/

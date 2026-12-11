@@ -24,3 +24,7 @@ for path in sorted(RAW.rglob("*.docx")):
     unique = len({c.id for c in clauses})
     print(f"{spec_id}: {len(clauses)} clauses, {tables} tables, "
           f"{empty} without text, {unique} unique ids")
+    no_number = [c.title for c in clauses if not c.number]
+    dash = [t for t in no_number if t.startswith("-")]
+    others = [t for t in no_number if not t.startswith("-")]
+    print(f"  unnumbered: {len(dash)} dash-style (normal), {len(others)} others, e.g. {others[:5]}")
