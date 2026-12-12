@@ -1,2 +1,3 @@
 ﻿ollama
 python-docx
+neo4j
