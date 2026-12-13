@@ -1,0 +1,202 @@
+[
+  {
+    "id": "p01",
+    "source": "q01",
+    "style": "plain-words",
+    "question": "A phone reaches the network through another phone acting as a relay. Which kinds of movement make the network keep that phone's service uninterrupted?",
+    "answer_id": "38.300-i90#16.12.6.0",
+    "breadcrumb": "16 Verticals Support > 16.12 Sidelink Relay > 16.12.6 Service Continuity for L2 U2N relay > 16.12.6.0 General"
+  },
+  {
+    "id": "p02",
+    "source": "q03",
+    "style": "plain-words",
+    "question": "How do drones send their identification and detect-and-avoid messages, and does that change depending on network coverage?",
+    "answer_id": "38.300-i90#16.18.8",
+    "breadcrumb": "16 Verticals Support > 16.18 Support for Aerial UE Communication > 16.18.8 BRID and DAA Support via A2X Communication"
+  },
+  {
+    "id": "p03",
+    "source": "q05",
+    "style": "plain-words",
+    "question": "In device-to-device retransmission feedback, what are the two ways a receiver can report acknowledgements, and how do their radio resource needs differ?",
+    "answer_id": "38.300-i90#5.7.4.1",
+    "breadcrumb": "5 Physical Layer > 5.7 Sidelink > 5.7.4 Physical layer procedures for sidelink > 5.7.4.1 HARQ feedback"
+  },
+  {
+    "id": "p04",
+    "source": "q07",
+    "style": "plain-words",
+    "question": "How does a relay node's mobile side decide when to start transmitting, compared with when it sees downlink frames arrive?",
+    "answer_id": "38.300-i90#5.3.5.3",
+    "breadcrumb": "5 Physical Layer > 5.3 Uplink > 5.3.5 Physical layer procedures > 5.3.5.3 Uplink timing control"
+  },
+  {
+    "id": "p05",
+    "source": "q09",
+    "style": "plain-words",
+    "question": "Can 5G direct device-to-device links dynamically share the same radio channel as 4G direct links?",
+    "answer_id": "38.300-i90#16.9.3.4",
+    "breadcrumb": "16 Verticals Support > 16.9 Sidelink > 16.9.3 Radio Resource Allocation > 16.9.3.4 LTE and NR Sidelink co-channel coexistence"
+  },
+  {
+    "id": "p06",
+    "source": "q11",
+    "style": "plain-words",
+    "question": "How does a phone tell the base station it wants lower latency for voice calls, and which message carries that request?",
+    "answer_id": "38.300-i90#16.2.1.2",
+    "breadcrumb": "16 Verticals Support > 16.2 IMS Voice > 16.2.1 Support for MMTEL IMS voice and video enhancements > 16.2.1.2 MMTEL voice quality/coverage enhancements"
+  },
+  {
+    "id": "p07",
+    "source": "q13",
+    "style": "plain-words",
+    "question": "In which situations can a phone use radio resources from two different base stations at the same time, each with its own scheduler?",
+    "answer_id": "38.300-i90#4.5",
+    "breadcrumb": "4 Overall Architecture and Functional Split > 4.5 Multi-Radio Dual Connectivity"
+  },
+  {
+    "id": "p08",
+    "source": "q15",
+    "style": "plain-words",
+    "question": "What can the base station ask a phone about the radio features it supports?",
+    "answer_id": "38.300-i90#7.5",
+    "breadcrumb": "7 RRC > 7.5 UE Capability Retrieval framework"
+  },
+  {
+    "id": "p09",
+    "source": "q17",
+    "style": "plain-words",
+    "question": "In the MAC message that changes which reference signal a phone uses to estimate path loss for sounding, what is the identifier field for?",
+    "answer_id": "38.321-i90#6.1.3.27",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.27 SRS Pathloss Reference RS Update MAC CE"
+  },
+  {
+    "id": "p10",
+    "source": "q19",
+    "style": "plain-words",
+    "question": "Once a random access attempt has succeeded, what does the MAC layer do next?",
+    "answer_id": "38.321-i90#5.1.6",
+    "breadcrumb": "5 MAC procedures > 5.1 Random Access procedure > 5.1.6 Completion of the Random Access procedure"
+  },
+  {
+    "id": "p11",
+    "source": "q22",
+    "style": "plain-words",
+    "question": "In the sidelink positioning resource request message, what does the destination index tell the receiver?",
+    "answer_id": "38.321-i90#6.1.3.74",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.74 SL-PRS Resource Request MAC CE"
+  },
+  {
+    "id": "p12",
+    "source": "q24",
+    "style": "plain-words",
+    "question": "Are there rules about how bit strings in MAC headers and payloads must be aligned and how long they can be?",
+    "answer_id": "38.321-i90#6.1.1",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.1 General"
+  },
+  {
+    "id": "p13",
+    "source": "q26",
+    "style": "plain-words",
+    "question": "What are the two parts of the message that tells a phone to adjust its transmit timing, and what does each one mean?",
+    "answer_id": "38.321-i90#6.1.3.4",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.4 Timing Advance Command MAC CE"
+  },
+  {
+    "id": "p14",
+    "source": "q28",
+    "style": "plain-words",
+    "question": "What jobs does the MAC layer do for uplink, downlink and device-to-device traffic?",
+    "answer_id": "38.321-i90#4.4",
+    "breadcrumb": "4 General > 4.4 Functions"
+  },
+  {
+    "id": "p15",
+    "source": "q30",
+    "style": "plain-words",
+    "question": "What does a MAC data unit look like overall, and what kinds of content can go inside it?",
+    "answer_id": "38.321-i90#6.1.2",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.2 MAC PDU (DL-SCH and UL-SCH except transparent MAC and Random Access Response)"
+  },
+  {
+    "id": "p16",
+    "source": "q31",
+    "style": "plain-words",
+    "question": "A phone gets coordination information from a peer about resources it should avoid. What does it do when it uses full or partial sensing in that resource pool?",
+    "answer_id": "38.321-i90#5.22.1.10.2",
+    "breadcrumb": "5 MAC procedures > 5.22 SL-SCH Data transfer and SL-PRS transmission > 5.22.1 SL-SCH Data and SL-PRS transmission > 5.22.1.10 IUC-Information Reporting > 5.22.1.10.2 Reception of IUC-Information Reporting"
+  },
+  {
+    "id": "p17",
+    "source": "q33",
+    "style": "plain-words",
+    "question": "When a cell gets reconfigured, what happens to the channel-state reference signal resource sets that were switched on semi-statically?",
+    "answer_id": "38.321-i90#5.18.2",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.2 Activation/Deactivation of Semi-persistent CSI-RS/CSI-IM resource set"
+  },
+  {
+    "id": "p18",
+    "source": "q35",
+    "style": "plain-words",
+    "question": "After receiving the logged measurement configuration, what does the phone record so it can report later?",
+    "answer_id": "38.331-i90#5.5a.1.3",
+    "breadcrumb": "5 Procedures > 5.5a Logged Measurements > 5.5a.1 Logged Measurement Configuration > 5.5a.1.3 Reception of the LoggedMeasurementConfiguration by the UE"
+  },
+  {
+    "id": "p19",
+    "source": "q37",
+    "style": "plain-words",
+    "question": "What should a phone do when an RRC message contains a value it cannot make sense of?",
+    "answer_id": "38.331-i90#10.3",
+    "breadcrumb": "10 Generic error handling > 10.3 Field set to a not comprehended value"
+  },
+  {
+    "id": "p20",
+    "source": "q39",
+    "style": "plain-words",
+    "question": "Under what circumstances does the phone postpone checking whether its access is barred?",
+    "answer_id": "38.331-i90#5.3.14.1",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.14 Unified Access Control > 5.3.14.1 General"
+  },
+  {
+    "id": "p21",
+    "source": "q41",
+    "style": "plain-words",
+    "question": "If a phone cannot get the system information it needs to use a satellite or air-to-ground cell, what does it do?",
+    "answer_id": "38.331-i90#5.2.2.5",
+    "breadcrumb": "5 Procedures > 5.2 System information > 5.2.2 System information acquisition > 5.2.2.5 Essential system information missing"
+  },
+  {
+    "id": "p22",
+    "source": "q43",
+    "style": "plain-words",
+    "question": "When the link to the master cell group fails, which activities does the phone halt right away?",
+    "answer_id": "38.331-i90#5.7.3b.2",
+    "breadcrumb": "5 Procedures > 5.7 Other > 5.7.3b MCG failure information > 5.7.3b.2 Initiation"
+  },
+  {
+    "id": "p23",
+    "source": "q45",
+    "style": "plain-words",
+    "question": "What should the phone do if the network asks it to delete a conditional configuration using an ID the phone does not have?",
+    "answer_id": "38.331-i90#5.3.5.13.2",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.5 RRC reconfiguration > 5.3.5.13 Conditional Reconfiguration > 5.3.5.13.2 Conditional reconfiguration removal"
+  },
+  {
+    "id": "p24",
+    "source": "q47",
+    "style": "plain-words",
+    "question": "Why would a phone broadcast timing information on a direct device-to-device link?",
+    "answer_id": "38.331-i90#5.8.5.1",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.5 Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning > 5.8.5.1 General"
+  },
+  {
+    "id": "p25",
+    "source": "q49",
+    "style": "plain-words",
+    "question": "What is the point of a remote device informing the network about itself while idle or inactive in a relay setup?",
+    "answer_id": "38.331-i90#5.8.9.8.1",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.9 Sidelink RRC procedure > 5.8.9.8 Remote UE information > 5.8.9.8.1 General"
+  }
+]

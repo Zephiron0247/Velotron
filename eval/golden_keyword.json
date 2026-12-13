@@ -1,0 +1,202 @@
+[
+  {
+    "id": "k01",
+    "source": "q02",
+    "style": "keyword",
+    "question": "positioning measurements uplink SRS transmission benefit",
+    "answer_id": "38.300-i90#5.3.6",
+    "breadcrumb": "5 Physical Layer > 5.3 Uplink > 5.3.6 Uplink Reference Signals and Measurements for Positioning"
+  },
+  {
+    "id": "k02",
+    "source": "q04",
+    "style": "keyword",
+    "question": "release with redirect UE context relocation RRC_INACTIVE resume UE state",
+    "answer_id": "38.300-i90#9.2.2.6",
+    "breadcrumb": "9 Mobility and State Transitions > 9.2 Intra-NR > 9.2.2 Mobility in RRC_INACTIVE > 9.2.2.6 Resume request responded with Release with Redirect, with UE context relocation"
+  },
+  {
+    "id": "k03",
+    "source": "q06",
+    "style": "keyword",
+    "question": "aerial UE flight path information reporting conditions",
+    "answer_id": "38.300-i90#16.18.6",
+    "breadcrumb": "16 Verticals Support > 16.18 Support for Aerial UE Communication > 16.18.6 Flight Path Information Reporting for Aerial UE Communication"
+  },
+  {
+    "id": "k04",
+    "source": "q08",
+    "style": "keyword",
+    "question": "NTN feeder link switchover soft hard service continuity gateway",
+    "answer_id": "38.300-i90#16.14.4.2",
+    "breadcrumb": "16 Verticals Support > 16.14 Non-Terrestrial Networks > 16.14.4 Switchover > 16.14.4.2 Assumptions"
+  },
+  {
+    "id": "k05",
+    "source": "q10",
+    "style": "keyword",
+    "question": "DRX PTM PTP multicast connected inactive configuration",
+    "answer_id": "38.300-i90#16.10.5.6",
+    "breadcrumb": "16 Verticals Support > 16.10 Multicast and Broadcast Services > 16.10.5 Multicast Handling > 16.10.5.6 DRX"
+  },
+  {
+    "id": "k06",
+    "source": "q12",
+    "style": "keyword",
+    "question": "shared cell identity PLMN SNPN PNI-NPN indication RAN sharing",
+    "answer_id": "38.300-i90#4.6",
+    "breadcrumb": "4 Overall Architecture and Functional Split > 4.6 Radio Access Network Sharing"
+  },
+  {
+    "id": "k07",
+    "source": "q14",
+    "style": "keyword",
+    "question": "positioning methods DL PRS UE support",
+    "answer_id": "38.300-i90#5.2.6",
+    "breadcrumb": "5 Physical Layer > 5.2 Downlink > 5.2.6 Downlink Reference Signals and Measurements for Positioning"
+  },
+  {
+    "id": "k08",
+    "source": "q16",
+    "style": "keyword",
+    "question": "RRC message segmentation segment transport",
+    "answer_id": "38.300-i90#7.10",
+    "breadcrumb": "7 RRC > 7.10 Segmentation of RRC messages"
+  },
+  {
+    "id": "k09",
+    "source": "q18",
+    "style": "keyword",
+    "question": "BFD-RS Indication MAC CE variable size fields",
+    "answer_id": "38.321-i90#6.1.3.58",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.58 BFD-RS Indication MAC CE"
+  },
+  {
+    "id": "k10",
+    "source": "q20",
+    "style": "keyword",
+    "question": "Toffset,2 two-octet field Case-7 timing advance offset MAC CE",
+    "answer_id": "38.321-i90#6.1.3.38",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.38 Case-7 Timing advance offset MAC CE"
+  },
+  {
+    "id": "k11",
+    "source": "q21",
+    "style": "keyword",
+    "question": "MAC entity PPW Activation/Deactivation Command DL MAC CE pre-configured PPW",
+    "answer_id": "38.321-i90#5.18.21",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.21 PPW Activation/Deactivation Command"
+  },
+  {
+    "id": "k12",
+    "source": "q23",
+    "style": "keyword",
+    "question": "sidelink CSI reporting MAC CE rank indicator field format",
+    "answer_id": "38.321-i90#6.1.3.35",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.35 Sidelink CSI Reporting MAC CE"
+  },
+  {
+    "id": "k13",
+    "source": "q25",
+    "style": "keyword",
+    "question": "Differential Koffset MAC CE received MAC entity notify lower layers",
+    "answer_id": "38.321-i90#5.18.24",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.24 Update of Differential Koffset"
+  },
+  {
+    "id": "k14",
+    "source": "q27",
+    "style": "keyword",
+    "question": "MAC entity receives Enhanced Unified TCI States Activation/Deactivation MAC CE serving cell",
+    "answer_id": "38.321-i90#5.18.33",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.33 Enhanced Unified TCI States Activation/Deactivation MAC CE"
+  },
+  {
+    "id": "k15",
+    "source": "q29",
+    "style": "keyword",
+    "question": "MAC entity receives PUSCH Pathloss Reference RS Update MAC CE action",
+    "answer_id": "38.321-i90#5.18.15",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.15 Update of Pathloss Reference RS of PUSCH"
+  },
+  {
+    "id": "k16",
+    "source": "q32",
+    "style": "keyword",
+    "question": "MAC entity receives SRS Pathloss Reference RS Update MAC CE action",
+    "answer_id": "38.321-i90#5.18.14",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.14 Update of Pathloss Reference RS of SRS"
+  },
+  {
+    "id": "k17",
+    "source": "q34",
+    "style": "keyword",
+    "question": "measurement gap active MAC entity suspended activities",
+    "answer_id": "38.321-i90#5.14",
+    "breadcrumb": "5 MAC procedures > 5.14 Handling of measurement gaps"
+  },
+  {
+    "id": "k18",
+    "source": "q36",
+    "style": "keyword",
+    "question": "NCR-MT forward configuration periodic forwarding resource",
+    "answer_id": "38.331-i90#5.3.5.5.14",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.5 RRC reconfiguration > 5.3.5.5 Cell Group configuration > 5.3.5.5.14 NCR-Fwd configuration"
+  },
+  {
+    "id": "k19",
+    "source": "q38",
+    "style": "keyword",
+    "question": "MasterInformationBlockSidelink SyncRef UE valid before sidelink transmission",
+    "answer_id": "38.331-i90#5.8.9.4.1",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.9 Sidelink RRC procedure > 5.8.9.4 Sidelink common control information > 5.8.9.4.1 General"
+  },
+  {
+    "id": "k20",
+    "source": "q40",
+    "style": "keyword",
+    "question": "multicast MRB release UE RRC_INACTIVE",
+    "answer_id": "38.331-i90#5.10.3.3",
+    "breadcrumb": "5 Procedures > 5.10 MBS multicast reception in RRC_INACTIVE > 5.10.3 MRB configuration > 5.10.3.3 Multicast MRB release"
+  },
+  {
+    "id": "k21",
+    "source": "q42",
+    "style": "keyword",
+    "question": "U2U relay discovery neighbor UE proximity conditions",
+    "answer_id": "38.331-i90#5.8.16.3",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.16 NR sidelink U2U Relay UE operation > 5.8.16.3 Neighbor UE(s) in proximity conditions"
+  },
+  {
+    "id": "k22",
+    "source": "q44",
+    "style": "keyword",
+    "question": "pathloss reference RSRP derivation TA validation RRC_INACTIVE",
+    "answer_id": "38.331-i90#5.7.17",
+    "breadcrumb": "5 Procedures > 5.7 Other > 5.7.17 Derivation of pathloss reference for TA validation of SRS for Positioning transmission and CG-SDT in RRC_INACTIVE"
+  },
+  {
+    "id": "k23",
+    "source": "q46",
+    "style": "keyword",
+    "question": "BH RLC channel release IAB-node SCG release logical channels",
+    "answer_id": "38.331-i90#5.3.5.5.10",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.5 RRC reconfiguration > 5.3.5.5 Cell Group configuration > 5.3.5.5.10 BH RLC channel release"
+  },
+  {
+    "id": "k24",
+    "source": "q48",
+    "style": "keyword",
+    "question": "measId removal reportOnScellActivation timer",
+    "answer_id": "38.331-i90#5.5.2.2",
+    "breadcrumb": "5 Procedures > 5.5 Measurements > 5.5.2 Measurement configuration > 5.5.2.2 Measurement identity removal"
+  },
+  {
+    "id": "k25",
+    "source": "q50",
+    "style": "keyword",
+    "question": "sidelink DRX assistance information peer UE",
+    "answer_id": "38.331-i90#5.8.9.6.3",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.9 Sidelink RRC procedure > 5.8.9.6 Sidelink UE assistance information > 5.8.9.6.3 Actions related to reception of UEAssistanceInformationSidelink message"
+  }
+]

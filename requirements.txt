@@ -1,3 +1,6 @@
 ﻿ollama
 python-docx
 neo4j
+chromadb
+rank-dm25
+sentence-transformers

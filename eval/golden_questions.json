@@ -1,0 +1,302 @@
+[
+  {
+    "id": "q01",
+    "question": "In sidelink relay operation, which mobility cases trigger the service continuity procedure?",
+    "answer_id": "38.300-i90#16.12.6.0",
+    "breadcrumb": "16 Verticals Support > 16.12 Sidelink Relay > 16.12.6 Service Continuity for L2 U2N relay > 16.12.6.0 General"
+  },
+  {
+    "id": "q02",
+    "question": "What types of measurements can benefit from the transmission of SRS for positioning?",
+    "answer_id": "38.300-i90#5.3.6",
+    "breadcrumb": "5 Physical Layer > 5.3 Uplink > 5.3.6 Uplink Reference Signals and Measurements for Positioning"
+  },
+  {
+    "id": "q03",
+    "question": "What mechanisms are supported by the BRID and DAA systems for transmitting messages, and how do they differ in coverage scenarios?",
+    "answer_id": "38.300-i90#16.18.8",
+    "breadcrumb": "16 Verticals Support > 16.18 Support for Aerial UE Communication > 16.18.8 BRID and DAA Support via A2X Communication"
+  },
+  {
+    "id": "q04",
+    "question": "What is the final state of the UE after the network sends a Release with Redirect, with UE Context relocation?",
+    "answer_id": "38.300-i90#9.2.2.6",
+    "breadcrumb": "9 Mobility and State Transitions > 9.2 Intra-NR > 9.2.2 Mobility in RRC_INACTIVE > 9.2.2.6 Resume request responded with Release with Redirect, with UE context relocation"
+  },
+  {
+    "id": "q05",
+    "question": "What are the two options for transmitting PSFCH feedback in sidelink HARQ, and how do they differ in terms of resource usage?",
+    "answer_id": "38.300-i90#5.7.4.1",
+    "breadcrumb": "5 Physical Layer > 5.7 Sidelink > 5.7.4 Physical layer procedures for sidelink > 5.7.4.1 HARQ feedback"
+  },
+  {
+    "id": "q06",
+    "question": "Does the Aerial UE report flight path information to the NG-RAN at its discretion, or is the reporting triggered by specific conditions?",
+    "answer_id": "38.300-i90#16.18.6",
+    "breadcrumb": "16 Verticals Support > 16.18 Support for Aerial UE Communication > 16.18.6 Flight Path Information Reporting for Aerial UE Communication"
+  },
+  {
+    "id": "q07",
+    "question": "How do IAB-MTs determine their uplink transmission timing in relation to their observed downlink receive timing?",
+    "answer_id": "38.300-i90#5.3.5.3",
+    "breadcrumb": "5 Physical Layer > 5.3 Uplink > 5.3.5 Physical layer procedures > 5.3.5.3 Uplink timing control"
+  },
+  {
+    "id": "q08",
+    "question": "Does the type of feeder link switch over (soft or hard) impact the degree of continuity of the NTN payload connection to the NTN Gateway?",
+    "answer_id": "38.300-i90#16.14.4.2",
+    "breadcrumb": "16 Verticals Support > 16.14 Non-Terrestrial Networks > 16.14.4 Switchover > 16.14.4.2 Assumptions"
+  },
+  {
+    "id": "q09",
+    "question": "Does NR sidelink's dynamic co-channel coexistence feature allow for sharing of co-channel resources with LTE sidelink transmissions?",
+    "answer_id": "38.300-i90#16.9.3.4",
+    "breadcrumb": "16 Verticals Support > 16.9 Sidelink > 16.9.3 Radio Resource Allocation > 16.9.3.4 LTE and NR Sidelink co-channel coexistence"
+  },
+  {
+    "id": "q10",
+    "question": "How do UEs configure DRX for PTM/PTP transmission depending on their connection state?",
+    "answer_id": "38.300-i90#16.10.5.6",
+    "breadcrumb": "16 Verticals Support > 16.10 Multicast and Broadcast Services > 16.10.5 Multicast Handling > 16.10.5.6 DRX"
+  },
+  {
+    "id": "q11",
+    "question": "How does a UE indicate its preference for a reduced air interface delay to a gNB, and what type of message is sent to achieve this?",
+    "answer_id": "38.300-i90#16.2.1.2",
+    "breadcrumb": "16 Verticals Support > 16.2 IMS Voice > 16.2.1 Support for MMTEL IMS voice and video enhancements > 16.2.1.2 MMTEL voice quality/coverage enhancements"
+  },
+  {
+    "id": "q12",
+    "question": "How does a shared Cell Identity in an NG-RAN indicate the types of PLMNs, SNPNs, and PNI-NPNs it belongs to?",
+    "answer_id": "38.300-i90#4.6",
+    "breadcrumb": "4 Overall Architecture and Functional Split > 4.6 Radio Access Network Sharing"
+  },
+  {
+    "id": "q13",
+    "question": "What scenarios can a UE use Multi-Radio Dual Connectivity (MR-DC) to utilize radio resources provided by two distinct schedulers in different NG-RAN nodes?",
+    "answer_id": "38.300-i90#4.5",
+    "breadcrumb": "4 Overall Architecture and Functional Split > 4.5 Multi-Radio Dual Connectivity"
+  },
+  {
+    "id": "q14",
+    "question": "What positioning methods can a UE support using DL PRS signals?",
+    "answer_id": "38.300-i90#5.2.6",
+    "breadcrumb": "5 Physical Layer > 5.2 Downlink > 5.2.6 Downlink Reference Signals and Measurements for Positioning"
+  },
+  {
+    "id": "q15",
+    "question": "What type of information can a gNB request from a UE regarding its radio access capabilities?",
+    "answer_id": "38.300-i90#7.5",
+    "breadcrumb": "7 RRC > 7.5 UE Capability Retrieval framework"
+  },
+  {
+    "id": "q16",
+    "question": "What is the method used to transport individual segments of an RRC message in the RRC layer?",
+    "answer_id": "38.300-i90#7.10",
+    "breadcrumb": "7 RRC > 7.10 Segmentation of RRC messages"
+  },
+  {
+    "id": "q17",
+    "question": "What is the purpose of the Pathloss Reference RS ID field in the SRS Pathloss Reference RS Update MAC CE?",
+    "answer_id": "38.321-i90#6.1.3.27",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.27 SRS Pathloss Reference RS Update MAC CE"
+  },
+  {
+    "id": "q18",
+    "question": "What information about the BFD-RS Indication MAC CE can be determined from its variable size fields?",
+    "answer_id": "38.321-i90#6.1.3.58",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.58 BFD-RS Indication MAC CE"
+  },
+  {
+    "id": "q19",
+    "question": "What actions does a MAC entity take upon successful completion of a Random Access procedure?",
+    "answer_id": "38.321-i90#5.1.6",
+    "breadcrumb": "5 MAC procedures > 5.1 Random Access procedure > 5.1.6 Completion of the Random Access procedure"
+  },
+  {
+    "id": "q20",
+    "question": "What is the meaning of the two-octet field \"Toffset,2\" in the Case-7 Timing advance offset MAC CE?",
+    "answer_id": "38.321-i90#6.1.3.38",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.38 Case-7 Timing advance offset MAC CE"
+  },
+  {
+    "id": "q21",
+    "question": "What happens to pre-configured PPW when the network sends a DL MAC CE for PPW Activation/Deactivation Command?",
+    "answer_id": "38.321-i90#5.18.21",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.21 PPW Activation/Deactivation Command"
+  },
+  {
+    "id": "q22",
+    "question": "What specific information about the SL-PRS Resource Request MAC CE is provided by the Destination Index field?",
+    "answer_id": "38.321-i90#6.1.3.74",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.74 SL-PRS Resource Request MAC CE"
+  },
+  {
+    "id": "q23",
+    "question": "What is the format of the Rank Indicator field in the Sidelink CSI Reporting MAC CE?",
+    "answer_id": "38.321-i90#6.1.3.35",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.35 Sidelink CSI Reporting MAC CE"
+  },
+  {
+    "id": "q24",
+    "question": "What are the requirements for the alignment and length of MAC PDU, SDU, CE, and subheader bit strings?",
+    "answer_id": "38.321-i90#6.1.1",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.1 General"
+  },
+  {
+    "id": "q25",
+    "question": "What information must the MAC entity notify to lower layers when it receives a Differential Koffset MAC CE?",
+    "answer_id": "38.321-i90#5.18.24",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.24 Update of Differential Koffset"
+  },
+  {
+    "id": "q26",
+    "question": "What are the two fields within the Timing Advance Command MAC CE and what do they represent?",
+    "answer_id": "38.321-i90#6.1.3.4",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.3 MAC Control Elements (CEs) > 6.1.3.4 Timing Advance Command MAC CE"
+  },
+  {
+    "id": "q27",
+    "question": "What happens when a MAC entity receives an Enhanced Unified TCI States Activation/Deactivation MAC CE on a Serving Cell?",
+    "answer_id": "38.321-i90#5.18.33",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.33 Enhanced Unified TCI States Activation/Deactivation MAC CE"
+  },
+  {
+    "id": "q28",
+    "question": "What types of MAC functions are associated with uplink, downlink, and sidelink transmissions?",
+    "answer_id": "38.321-i90#4.4",
+    "breadcrumb": "4 General > 4.4 Functions"
+  },
+  {
+    "id": "q29",
+    "question": "What action should a MAC entity take when it receives a PUSCH Pathloss Reference RS Update MAC CE on a Serving Cell?",
+    "answer_id": "38.321-i90#5.18.15",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.15 Update of Pathloss Reference RS of PUSCH"
+  },
+  {
+    "id": "q30",
+    "question": "What is the general structure of a MAC PDU, and what types of data can be included in it?",
+    "answer_id": "38.321-i90#6.1.2",
+    "breadcrumb": "6 Protocol Data Units, formats and parameters > 6.1 Protocol Data Units > 6.1.2 MAC PDU (DL-SCH and UL-SCH except transparent MAC and Random Access Response)"
+  },
+  {
+    "id": "q31",
+    "question": "What happens when a UE receives Sidelink Inter-UE Coordination Information MAC CE and is configured to use full sensing or partial sensing in the resource pool where the non-preferred resource set is located?",
+    "answer_id": "38.321-i90#5.22.1.10.2",
+    "breadcrumb": "5 MAC procedures > 5.22 SL-SCH Data transfer and SL-PRS transmission > 5.22.1 SL-SCH Data and SL-PRS transmission > 5.22.1.10 IUC-Information Reporting > 5.22.1.10.2 Reception of IUC-Information Reporting"
+  },
+  {
+    "id": "q32",
+    "question": "What action must a MAC entity take when it receives an SRS Pathloss Reference RS Update MAC CE on a Serving Cell?",
+    "answer_id": "38.321-i90#5.18.14",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.14 Update of Pathloss Reference RS of SRS"
+  },
+  {
+    "id": "q33",
+    "question": "What happens to the configured Semi-persistent CSI-RS/CSI-IM resource sets when the network reconfigures the cell, and how are they initially handled?",
+    "answer_id": "38.321-i90#5.18.2",
+    "breadcrumb": "5 MAC procedures > 5.18 Handling of MAC CEs > 5.18.2 Activation/Deactivation of Semi-persistent CSI-RS/CSI-IM resource set"
+  },
+  {
+    "id": "q34",
+    "question": "During an activated measurement gap, what activities are suspended by the MAC entity?",
+    "answer_id": "38.321-i90#5.14",
+    "breadcrumb": "5 MAC procedures > 5.14 Handling of measurement gaps"
+  },
+  {
+    "id": "q35",
+    "question": "What specific information does the UE need to store in the VarLogMeasReport after receiving the LoggedMeasurementConfiguration message?",
+    "answer_id": "38.331-i90#5.5a.1.3",
+    "breadcrumb": "5 Procedures > 5.5a Logged Measurements > 5.5a.1 Logged Measurement Configuration > 5.5a.1.3 Reception of the LoggedMeasurementConfiguration by the UE"
+  },
+  {
+    "id": "q36",
+    "question": "What happens when the NCR-MT receives a forward configuration that includes periodic forwarding resource configuration?",
+    "answer_id": "38.331-i90#5.3.5.5.14",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.5 RRC reconfiguration > 5.3.5.5 Cell Group configuration > 5.3.5.5.14 NCR-Fwd configuration"
+  },
+  {
+    "id": "q37",
+    "question": "What should a UE do when it encounters a RRC message with a field it doesn't understand?",
+    "answer_id": "38.331-i90#10.3",
+    "breadcrumb": "10 Generic error handling > 10.3 Field set to a not comprehended value"
+  },
+  {
+    "id": "q38",
+    "question": "Does a UE need to have a valid MasterInformationBlockSidelink message for a selected SyncRef UE before transmitting NR sidelink communication/discovery/positioning?",
+    "answer_id": "38.331-i90#5.8.9.4.1",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.9 Sidelink RRC procedure > 5.8.9.4 Sidelink common control information > 5.8.9.4.1 General"
+  },
+  {
+    "id": "q39",
+    "question": "What are the conditions under which access barring checks should be deferred?",
+    "answer_id": "38.331-i90#5.3.14.1",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.14 Unified Access Control > 5.3.14.1 General"
+  },
+  {
+    "id": "q40",
+    "question": "What happens at the UE when a multicast MBS radio bearer (MRB) is released?",
+    "answer_id": "38.331-i90#5.10.3.3",
+    "breadcrumb": "5 Procedures > 5.10 MBS multicast reception in RRC_INACTIVE > 5.10.3 MRB configuration > 5.10.3.3 Multicast MRB release"
+  },
+  {
+    "id": "q41",
+    "question": "If the UE cannot acquire the necessary SIBs for NTN or ATG access, what action should it take?",
+    "answer_id": "38.331-i90#5.2.2.5",
+    "breadcrumb": "5 Procedures > 5.2 System information > 5.2.2 System information acquisition > 5.2.2.5 Essential system information missing"
+  },
+  {
+    "id": "q42",
+    "question": "What are the conditions under which a UE is considered a neighbor UE in U2U Relay Discovery?",
+    "answer_id": "38.331-i90#5.8.16.3",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.16 NR sidelink U2U Relay UE operation > 5.8.16.3 Neighbor UE(s) in proximity conditions"
+  },
+  {
+    "id": "q43",
+    "question": "When a UE detects radio link failure of the MCG, what actions should it stop or suspend immediately?",
+    "answer_id": "38.331-i90#5.7.3b.2",
+    "breadcrumb": "5 Procedures > 5.7 Other > 5.7.3b MCG failure information > 5.7.3b.2 Initiation"
+  },
+  {
+    "id": "q44",
+    "question": "What is the process for deriving the downlink pathloss reference RSRP for TA validation when a UE is in RRC_INACTIVE mode and receives a request for pathloss reference derivation?",
+    "answer_id": "38.331-i90#5.7.17",
+    "breadcrumb": "5 Procedures > 5.7 Other > 5.7.17 Derivation of pathloss reference for TA validation of SRS for Positioning transmission and CG-SDT in RRC_INACTIVE"
+  },
+  {
+    "id": "q45",
+    "question": "What should the UE do with the conditional reconfiguration entries when it receives a message with a list of conditional reconfigurations to remove, but one of those IDs is not currently part of its configuration?",
+    "answer_id": "38.331-i90#5.3.5.13.2",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.5 RRC reconfiguration > 5.3.5.13 Conditional Reconfiguration > 5.3.5.13.2 Conditional reconfiguration removal"
+  },
+  {
+    "id": "q46",
+    "question": "What are the steps taken by an IAB-node to handle the release of RLC entities and logical channels, especially when an SCG release occurs?",
+    "answer_id": "38.331-i90#5.3.5.5.10",
+    "breadcrumb": "5 Procedures > 5.3 Connection control > 5.3.5 RRC reconfiguration > 5.3.5.5 Cell Group configuration > 5.3.5.5.10 BH RLC channel release"
+  },
+  {
+    "id": "q47",
+    "question": "What is the purpose of transmitting synchronisation information in NR sidelink communication/discovery/positioning?",
+    "answer_id": "38.331-i90#5.8.5.1",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.5 Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning > 5.8.5.1 General"
+  },
+  {
+    "id": "q48",
+    "question": "What happens to the measurement reporting timer if the reportType is set to reportOnScellActivation for a measId being removed from the current UE configuration?",
+    "answer_id": "38.331-i90#5.5.2.2",
+    "breadcrumb": "5 Procedures > 5.5 Measurements > 5.5.2 Measurement configuration > 5.5.2.2 Measurement identity removal"
+  },
+  {
+    "id": "q49",
+    "question": "What is the purpose of the remote UE information procedure in RRC Idle/RRC_INACTIVE mode for a L2 U2N Remote UE?",
+    "answer_id": "38.331-i90#5.8.9.8.1",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.9 Sidelink RRC procedure > 5.8.9.8 Remote UE information > 5.8.9.8.1 General"
+  },
+  {
+    "id": "q50",
+    "question": "Does a UE need to obtain sidelink DRX assistance information from its peer UE to determine the sidelink DRX configuration for that peer UE?",
+    "answer_id": "38.331-i90#5.8.9.6.3",
+    "breadcrumb": "5 Procedures > 5.8 Sidelink > 5.8.9 Sidelink RRC procedure > 5.8.9.6 Sidelink UE assistance information > 5.8.9.6.3 Actions related to reception of UEAssistanceInformationSidelink message"
+  }
+]
