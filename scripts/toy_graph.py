@@ -21,6 +21,7 @@ builder.add_edge(START, "find_cards")           # arrow: start -> person 1
 builder.add_edge("find_cards", "write_answer")  # arrow: person 1 -> person 2
 builder.add_edge("write_answer", END)           # arrow: person 2 -> finish
 graph = builder.compile()                       # lock the flow so we can run it
+graph = builder.compile()                       
 
 result = graph.invoke({"question": "What is T304?"})    # run it, giving only box 1
 print(result)                                           # see the full slip at the end        
