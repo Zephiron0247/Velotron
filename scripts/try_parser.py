@@ -31,7 +31,7 @@ clauses = parse_spec(path, "38.300")
 c = next(c for c in clauses if c.number == "4.3.1.1")
 print(c.id, "| parent:", c.parent)
 print(c.breadcrumb)
-print(c.breadcrumb)
+
 
 ids = {c.id for c in clauses}
 print(len(ids), "unique ids out of", len(clauses), "clauses")
