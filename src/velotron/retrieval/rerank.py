@@ -37,7 +37,6 @@ class HybridReranked:
     def __init__(self):
         self.hybrid = HybridSearch()    # step 1: the merged search
         self.reranker = Reranker()      # step 2: the careful re-render
-        self.reranker = Reranker()
 
     def search(self, question: str, k: int = 10, pool: int = 20, blend: bool = False) -> list[str]:
         candidates = self.hybrid.search(question, pool)     # get the top 20 candidates
