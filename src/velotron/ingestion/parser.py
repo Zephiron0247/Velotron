@@ -57,7 +57,6 @@ def parse_spec(path: Path, spec_id: str) -> list[Clause]:
     clauses: list[Clause] = []
     stack: list[Clause] = []       # the clauses currently "open", outermost first
     current = None
-    current = all
 
     for item in iter_body(doc):
         if isinstance(item, Table):

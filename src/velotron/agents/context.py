@@ -24,4 +24,3 @@ def build_context(store: CardStore, card_ids: list[str]) -> tuple[str, dict[int,
         numbering[n] = cid
         parts.append(f"[{n}]({cid})\n{store.text_of(cid)}")    # "[2] (id)" then the text
     return "\n\n".join(parts), numbering                  # one big block + the map
-
