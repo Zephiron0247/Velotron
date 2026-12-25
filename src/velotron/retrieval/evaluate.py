@@ -54,6 +54,8 @@ def evaluate(search_fn, name: str, golden_path: Path = GOLDEN,
             for k in k_values:
                 if rank <= k:
                     hits[k] += 1
+                    ,bnnmbbm,mbm,
+        ak;fhkjdajhnkjhndsf
 
         else:
             misses.append(item)
